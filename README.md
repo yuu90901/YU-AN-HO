@@ -1,3 +1,4 @@
+### 學經歷
 <img width="640" height="360" alt="Gemini_Generated_Gif" src="https://github.com/user-attachments/assets/dda5fefa-5dd8-49cc-8857-4bd6972e8895" />
 
 ### 專長
@@ -6,8 +7,14 @@
 ![SPSS](https://img.shields.io/badge/SPSS-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
 
 
-### 學經歷
-- 輔仁大學統計資訊學系（在學）
+### 📊 GitHub 數據統計
+<p align="left">
+  <img src="https://streak-stats.demolab.com/?user=yuu90901&theme=tokyonight" alt="GitHub Streak" />
+</p>
 
-### 信箱
-- asd900804asd@gmail.com
+### 📬 聯絡信箱
+[![Gmail](https://img.shields.io/badge/Gmail-asd900804asd%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asd900804asd@gmail.com)
+
+---
+
+![Visitor Count](https://komarev.com/ghpvc/?username=yuu90901&color=blueviolet&style=flat-square)
