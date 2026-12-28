@@ -1,4 +1,3 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Hi+there!+I'm+Yu-An+Ho.;Statistics+%26+Information+Science+%40+FJU;Data+Analysis+%7C+Time+Series+%7C+Python+%26+R)](https://git.io/typing-svg)
 
 ### 學經歷
 <img width="640" height="360" alt="Gemini_Generated_Gif" src="https://github.com/user-attachments/assets/dda5fefa-5dd8-49cc-8857-4bd6972e8895" />
@@ -20,3 +19,5 @@
 ---
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=yuu90901&color=blueviolet&style=flat-square)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Hi+there!+I'm+Yu-An+Ho.;Statistics+%26+Information+Science+%40+FJU;Data+Analysis+%7C+Time+Series+%7C+Python+%26+R)](https://git.io/typing-svg)
