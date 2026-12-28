@@ -20,4 +20,8 @@
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=yuu90901&color=blueviolet&style=flat-square)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Hi+there!+I'm+Yu-An+Ho.;Statistics+%26+Information+Science+%40+FJU;Data+Analysis+%7C+Time+Series+%7C+Python+%26+R)](https://git.io/typing-svg)
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=000000&center=true&vCenter=true&width=640&lines=Hi+there!+I'm+Yu-An+Ho+%F0%9F%91%8B;Statistics+%26+Information+Science+%40+FJU;Time+Series+%7C+Data+Analysis+%7C+Machine+Learning" alt="Typing SVG" />
+  </a>
+</p>
